@@ -79,6 +79,20 @@ Weihao Tan, Changjiu Jiang, Yu Duan, **Mingcong Lei**, Li JiaGeng, Yitian Hong, 
 </div>
 </div>
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/UniForget_page-0001.jpg' alt="UniForget" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](https://arxiv.org/abs/2611.04467)
+
+Zhongkai Xue\*, Junkai Chen\*, **Mingcong Lei**\*, Rumo Zhang, Yixiao Liu, Zhimin Sun, Shu Wu, Qiang Liu, Lihua Zhang, Liang Wang
+
+(\* equal contribution)
+
+[Paper](https://arxiv.org/abs/2611.04467)
+
+</div>
+</div>
+
 # 📄 Technical Report
 
 
