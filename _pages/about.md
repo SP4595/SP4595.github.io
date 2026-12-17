@@ -26,6 +26,7 @@ My research focuses on embodied AI and robotics, particularly at the intersectio
 
 
 # 🔥 News
+* *2026.12*:  🎉🎉 One paper was accepted to **ICLR 2027**.
 * *2026.10*: 🚀 **RoboMemory** code is now [open source](https://github.com/SP4595/RoboMemory-Code)!
 * *2026.09*:  🎉🎉 Our paper **RoboMemory** was accepted to **CoRL 2026**.
 * *2026.06*:  🎉🎉 One paper was accepted to **ECCV 2026**.
@@ -39,8 +40,19 @@ My research focuses on embodied AI and robotics, particularly at the intersectio
 
 # 📝 Selected Publications
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/UniForget_page-0001.jpg' alt="UniForget" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
 
+[Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](https://arxiv.org/abs/2611.04467)
 
+Zhongkai Xue\*, Junkai Chen\*, **Mingcong Lei**\*, Rumo Zhang, Yixiao Liu, Zhimin Sun, Shu Wu, Qiang Liu, Lihua Zhang, Liang Wang
+
+(\* equal contribution)
+
+[Paper](https://arxiv.org/abs/2611.04467)
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CoRL 2026</div><img src='images/robomemory.jpg' alt="RoboMemory" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -75,20 +87,6 @@ Weihao Tan, Changjiu Jiang, Yu Duan, **Mingcong Lei**, Li JiaGeng, Yitian Hong, 
 **Mingcong Lei**, Ge Wang, Yiming Zhao, Zhixin Mai, Qing Zhao, Yao Guo, Zhen Li, Shuguang Cui, Yatong Han, Jinke Ren
 
 [Project](https://sp4595.github.io/CLEA/) · [Code](https://github.com/SP4595/CLEA-Closed-Loop-Embodied-Agent) · [![CLEA GitHub stars](https://img.shields.io/github/stars/SP4595/CLEA-Closed-Loop-Embodied-Agent?style=social)](https://github.com/SP4595/CLEA-Closed-Loop-Embodied-Agent)
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Preprint</div><img src='images/UniForget_page-0001.jpg' alt="UniForget" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](https://arxiv.org/abs/2611.04467)
-
-Zhongkai Xue\*, Junkai Chen\*, **Mingcong Lei**\*, Rumo Zhang, Yixiao Liu, Zhimin Sun, Shu Wu, Qiang Liu, Lihua Zhang, Liang Wang
-
-(\* equal contribution)
-
-[Paper](https://arxiv.org/abs/2611.04467)
 
 </div>
 </div>
